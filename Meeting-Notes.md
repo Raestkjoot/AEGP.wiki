@@ -1,1 +1,0 @@
-[Meeting 30/08 - 2024](https://github.com/Raestkjoot/AEGP/wiki/Meeting-30-08-%E2%80%90-2024)
