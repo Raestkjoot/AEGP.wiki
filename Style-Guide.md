@@ -28,6 +28,25 @@ func() {
 ### Header files
 - We want public members at the top and private at the bottom. This way a user can quickly get an overview of the public API at the top, and only look further down for implementation details.
 - Similar members are grouped together
+- We use `#pragma once` at the top, not old C-style `#ifdef` guards
+
+### Includes
+- Try to include in .cpp files rather than header files.
+- We use `""` for our own headers and `<>` for external headers, such as the standard library or glm.
+- The general structure of includes is as follows:
+  1. If this is a .cpp file, its corresponding header should be the first include, using `""`
+  2. Then our internal headers with `""`
+  3. Finally, external headers with `<>`
+```cpp
+#include "Example.h"
+
+#include "A.h"
+#include "B.h"
+
+#include <spdlog/spdlog.h>
+
+void Example::Foo() {
+```
 
 ### Folders and Files
 - **Case:** `PascalCase`
