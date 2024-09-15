@@ -58,3 +58,7 @@ class Example; >> Example.cpp | Example.h
 
 ### GameObjects
 - **Case:** `PascalCase`
+
+### Further References
+- [CPP Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/tree/master)
+- [CppCon 2019: Kate Gregory “Naming is Hard: Let's Do Better”](https://youtu.be/MBRoCdtZOYg?si=_jWJGVuYcEQTz_Rl)
