@@ -29,7 +29,7 @@ func() {
 - We want public members at the top and private at the bottom. This way a user can quickly get an overview of the public API at the top, and only look further down for implementation details.
 - Similar members are grouped together
 - We use `#pragma once` at the top, not old C-style `#ifdef` guards
-- Default initializers for member variables should be where they are defined, rather than in the constructor. `int _num {1};` rather than `Example() : _num(1) {}`
+- Default initializers for member variables should be where they are defined, rather than in the constructor. `int _num {1};` rather than `Example() : _num(1) {}`. Exception: When we want to something specific with the constructor.
 
 ### Includes
 - Try to include in .cpp files rather than header files.
