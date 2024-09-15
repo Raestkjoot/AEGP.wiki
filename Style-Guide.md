@@ -32,7 +32,7 @@ func() {
 
 ### Includes
 - Try to include in .cpp files rather than header files.
-- We use `""` for our own headers and `<>` for external headers, such as the standard library or glm.
+- We use `""` for our own headers (also our own libraries) and `<>` for external headers, such as the standard library or glm.
 - The general structure of includes is as follows:
   1. If this is a .cpp file, its corresponding header should be the first include, using `""`
   2. Then our internal headers with `""`
