@@ -57,9 +57,6 @@ void Example::Foo() {
 class Example; >> Example.cpp | Example.h
 ```
 
-### GameObjects
-- **Case:** `PascalCase`
-
 ### Further References
 - [CPP Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 - [CppCon 2019: Kate Gregory “Naming is Hard: Let's Do Better”](https://youtu.be/MBRoCdtZOYg?si=_jWJGVuYcEQTz_Rl)
